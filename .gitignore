@@ -1,0 +1,5 @@
+# OTel binaries
+agent/bin/
+
+# env files
+agent/configs/.env
